@@ -84,7 +84,7 @@
   <img width="12" />
 </div>
 
-# 🌏Social links
+# 🌏 Social links
 
 <div align="center">
   <a href="https://www.linkedin.com/in/vasu-makadia"><img href="" src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="45" height="30" alt="linkedin logo"  /></a>
@@ -93,7 +93,7 @@
 
 </div>
 
-# 📊Github Stats
+# 📊 Github Stats
 
 <table
   align="center"
@@ -135,20 +135,30 @@
   </tr>
 </table>
 
-# 🏆Github Trophies
+# 🏆 Github Trophies
 
 <div align="center">
-  
+
   ![](https://github-profile-trophy.vercel.app/?username=vasu03&theme=discord&no-frame=true&no-bg=false&margin-w=4)
-  
+
 </div>
 
-# 🏷️Tech Quote
+# 🏷️ Tech Quote
 
 <div align="center">
   
   ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
   
 </div>
+
+<!--
+# 🌟 Featured Projects
+
+<div align="center">
+  
+  ![Traverso Repo](https://github-readme-stats.vercel.app/api/pin/?username=vasu03&repo=traverso&&cache_seconds=21600&show=prs_merged,prs_merged_percentage&hide_border=true&border_radius=8&show_icons=true&icon_color=74f190&title_color=14b8a6&text_color=f4f4f5&bg_color=22272e)
+
+</div>
+-->
 
 <!-- <img src="https://github-readme-streak-stats.herokuapp.com?user=vasu03&stroke=ffffff&background=22272e&ring=14b8a6&fire=14b8a6&currStreakNum=ffffff&currStreakLabel=14b8a6&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub Streak" /><br/> -->
