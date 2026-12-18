@@ -117,7 +117,7 @@
       style="border: none; padding: 0; margin: 0; width: 50%;"
     >
       <img
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=vasu03&langs_count=10&hide_border=true&border_radius=8&show_icons=true&icon_color=74f190&title_color=14b8a6&text_color=f4f4f5&bg_color=22272e"
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=vasu03&langs_count=7&hide_border=true&border_radius=8&show_icons=true&icon_color=74f190&title_color=14b8a6&text_color=f4f4f5&bg_color=22272e"
         alt="Top Languages"
         style="display: block; width: 100%; height: auto; border: none; margin: 0; padding: 0;"
       />
@@ -135,6 +135,7 @@
   </tr>
 </table>
 
+<!--
 # 🏆 Github Trophies
 
 <div align="center">
@@ -142,7 +143,7 @@
   ![](https://github-profile-trophy.vercel.app/?username=vasu03&theme=discord&no-frame=true&no-bg=false&margin-w=4)
 
 </div>
-
+-->
 # 🏷️ Tech Quote
 
 <div align="center">
